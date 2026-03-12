@@ -1,0 +1,5 @@
+{
+  "name": "급똥여지도 (Restroom Finder)",
+  "description": "위치 기반 사용자 참여형 화장실 지도 어플리케이션입니다.",
+  "requestFramePermissions": ["geolocation"]
+}
